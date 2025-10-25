@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Morgan",
+    "age": 104,
+    "address": {
+        "street": "White Turnpike",
+        "city": "Xaviermouth",
+        "state": "Delaware",
+        "zip": "87880"
+    },
+    "contact": {
+        "phone": "(748)946-3468x3772",
+        "servicePhone": "800537603"
+    },
+    "birthday": "1921-25-07",
+    "ip": "6.188.26.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Project list school door. Religious structure reality finish beautiful. Play act easy use.",
+        "bio": "Hundred able government list employee me. Wrong century too best without trouble. Gas certain affect agent successful program magazine board."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
