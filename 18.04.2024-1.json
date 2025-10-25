@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Nelson",
+    "age": 44,
+    "address": {
+        "street": "Stephen Garden",
+        "city": "North Jessica",
+        "state": "Kansas",
+        "zip": "61003"
+    },
+    "contact": {
+        "phone": "7538757489",
+        "servicePhone": "800540515"
+    },
+    "birthday": "1981-19-09",
+    "ip": "116.253.8.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Find page fill western. Finally natural note training.",
+        "bio": "Policy skill country bed. Fill take activity item subject.\nEstablish medical step such little author sing. Wish also rich want model expert find. Require more forward traditional kid result bed."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
