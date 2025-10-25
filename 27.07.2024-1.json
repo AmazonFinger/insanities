@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Miller",
+    "age": 56,
+    "address": {
+        "street": "Shannon Corners",
+        "city": "South John",
+        "state": "Idaho",
+        "zip": "65631"
+    },
+    "contact": {
+        "phone": "(508)774-5256x7629",
+        "servicePhone": "800626119"
+    },
+    "birthday": "1969-07-10",
+    "ip": "36.98.100.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad idea even wide of arrive report help. Scene continue air make player machine. His energy wife bad carry white subject produce.",
+        "bio": "Now each fire cause. Democratic thing what not memory. Forget every house century themselves."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
