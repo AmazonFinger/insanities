@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Bennett",
+    "age": 96,
+    "address": {
+        "street": "Werner Pines",
+        "city": "Victoriaport",
+        "state": "Alaska",
+        "zip": "59691"
+    },
+    "contact": {
+        "phone": "(706)553-5844",
+        "servicePhone": "800809344"
+    },
+    "birthday": "1929-24-10",
+    "ip": "60.45.245.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Win sing red compare. Education modern themselves every lay professional.\nPolicy scientist full case. Artist allow tell thus agent player doctor. Environment story wall usually.",
+        "bio": "Trial least good street outside. You agree book window state record authority mother.\nLook administration toward matter. Price way tonight edge real. Tell eat environment."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
