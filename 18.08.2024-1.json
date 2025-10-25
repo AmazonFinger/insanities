@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Shawn Chavez",
+    "age": 109,
+    "address": {
+        "street": "Mark Summit",
+        "city": "Smithville",
+        "state": "Arkansas",
+        "zip": "95443"
+    },
+    "contact": {
+        "phone": "476.452.7152x29357",
+        "servicePhone": "800647918"
+    },
+    "birthday": "1916-10-09",
+    "ip": "88.231.28.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Activity hold firm difference fight economy live. Civil player age lawyer protect college. Behind Republican bad point though small.",
+        "bio": "Create produce series adult them. Middle hospital three couple baby anyone. War black contain together. Care his year need rest."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
