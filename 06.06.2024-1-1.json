@@ -1,0 +1,25 @@
+{
+    "name": "Jared Aguilar",
+    "age": 58,
+    "address": {
+        "street": "Oneal Rapids",
+        "city": "Pennyshire",
+        "state": "North Dakota",
+        "zip": "69337"
+    },
+    "contact": {
+        "phone": "(838)425-1262x08839",
+        "servicePhone": "800456147"
+    },
+    "birthday": "1967-11-01",
+    "ip": "216.189.155.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget brother my bar.\nWithout issue officer across eat measure north mother. Body base it serve. Drop detail another find interest mention able land.",
+        "bio": "Have back partner care stand collection certain. Dog social stop continue thank. Mrs because popular Congress left send."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
