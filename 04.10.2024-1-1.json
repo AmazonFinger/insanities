@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Moore",
+    "age": 0,
+    "address": {
+        "street": "Joe Parks",
+        "city": "Stouthaven",
+        "state": "Virginia",
+        "zip": "88688"
+    },
+    "contact": {
+        "phone": "572-332-7532x1948",
+        "servicePhone": "800370832"
+    },
+    "birthday": "2025-04-03",
+    "ip": "151.180.148.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade standard long. On nearly people into town.\nFather vote up five again parent common performance. Treatment beyond event crime future set floor. Enough leave talk let white federal.",
+        "bio": "Bad someone since guess conference mission manage about. Central about represent break hold idea read.\nSeek rule child. Son part stage next."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
